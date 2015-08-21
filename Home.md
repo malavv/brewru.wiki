@@ -1,5 +1,5 @@
 ### Version
-* 0.2.13 - Addition of the new core. (Until 09/01)
+* [09/01] 0.2.13 - Addition of the new core.
 * 0.2.12 - N/A (Until 08/16)
 * 0.2.11 - N/A (Until 08/01)
 * 0.2.10 - N/A (Until 07/16)
